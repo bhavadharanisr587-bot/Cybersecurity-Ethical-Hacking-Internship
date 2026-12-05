@@ -36,3 +36,42 @@ Learning Objectives
 Purpose
 
 To develop practical cybersecurity knowledge through safe, authorized learning and documentation.
+
+5. Controlled Reconnaissance Lab
+
+Aim
+
+To understand how reconnaissance tools are used to collect and analyze information in a controlled cybersecurity lab.
+
+Scope and Authorization
+
+All practical activities must be limited to systems owned by me or systems for which explicit permission has been granted.
+
+Lab Environment
+
+- Operating System: To be updated
+- Tools: Nmap, Wireshark, Burp Suite and OWASP ZAP
+- Network: Authorized practice environment
+
+Objectives
+
+- Understand basic network discovery.
+- Learn to observe network traffic.
+- Understand web application testing tools.
+- Document observations safely.
+
+Methodology
+
+Practical activities will be performed in a controlled environment using authorized practice systems.
+
+Observations
+
+To be updated after completing practical exercises.
+
+Findings
+
+To be updated based on actual lab observations.
+
+Conclusion
+
+This lab helps develop an understanding of reconnaissance, network analysis and web application security testing while following ethical guidelines.
