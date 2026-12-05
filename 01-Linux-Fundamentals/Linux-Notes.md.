@@ -1,0 +1,60 @@
+Linux Fundamentals
+
+1. Introduction to Linux
+
+Linux is an open-source operating system widely used in servers, networking, and cybersecurity.
+
+2. Files and Directories
+
+- A file stores information.
+- A directory is used to organize files and other directories.
+
+Basic commands:
+
+- "pwd" – Displays the current directory.
+- "ls" – Lists files and directories.
+- "cd" – Changes the current directory.
+- "mkdir" – Creates a directory.
+- "touch" – Creates an empty file.
+
+3. File Permissions
+
+Linux permissions control who can read, write, or execute a file.
+
+- Read (r)
+- Write (w)
+- Execute (x)
+
+Command: "ls -l"
+
+4. Users and Groups
+
+Linux supports multiple users and groups to manage access and permissions.
+
+Commands:
+
+- "whoami" – Displays the current username.
+- "id" – Displays user and group information.
+- "groups" – Displays group membership.
+
+5. Processes
+
+A process is a running instance of a program.
+
+Commands:
+
+- "ps" – Displays process information.
+- "top" – Shows running processes.
+- "uptime" – Displays system uptime.
+
+6. Security Basics
+
+- Use strong passwords.
+- Follow the principle of least privilege.
+- Keep software updated.
+- Avoid unnecessary administrator access.
+- Review file permissions regularly.
+
+Conclusion
+
+Linux fundamentals provide an important foundation for understanding operating systems, permissions, and cybersecurity.
